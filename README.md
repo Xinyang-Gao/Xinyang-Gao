@@ -61,11 +61,11 @@
   <img src="https://img.shields.io/badge/Own%20Repos-8-b45b63?style=flat-square" alt="Own Repos" />
   <img src="https://img.shields.io/badge/Forks-26-6d6d66?style=flat-square" alt="Forks" />
   <img src="https://img.shields.io/badge/Stars-5-b8860b?style=flat-square" alt="Stars" />
-  <img src="https://img.shields.io/badge/Commits-989-b45b63?style=flat-square" alt="Commits" />
+  <img src="https://img.shields.io/badge/Commits-992-b45b63?style=flat-square" alt="Commits" />
   <img src="https://img.shields.io/badge/Followers-1-b45b63?style=flat-square" alt="Followers" />
 </p>
 
-<sub>**2023-11-14** 加入 · 关注者 **1** · 关注中 **8** · 同步于 2026-11-09 19:26（UTC+8）</sub>
+<sub>**2023-11-14** 加入 · 关注者 **1** · 关注中 **8** · 同步于 2026-11-16 19:10（UTC+8）</sub>
 <!-- STATS_SUMMARY:END -->
 
 <div align="center">
@@ -83,29 +83,29 @@
 <br>
 
 <!-- LANG_STATS:START -->
-**全部自有仓库代码总量 / Total own-repo code：`2.23 MB`**（2,333,772 字节 / bytes）
+**全部自有仓库代码总量 / Total own-repo code：`2.23 MB`**（2,338,554 字节 / bytes）
 
 覆盖 / covering **6** 种语言 / languages · 统计范围 / scope：**8** 个非 Fork 仓库 / non-fork repos
 
 | 语言 / Language | 占比 / Share | 代码量 / Size | 仓库数 / Repos |
 | :--- | :--- | ---: | ---: |
-| **TypeScript** | `▓▓▓▓▓▓▓░░░░░░░░░░░░░` 36.3% | 827.30 KB | 2 |
-| **CSS** | `▓▓▓▓▓░░░░░░░░░░░░░░░` 23.2% | 528.93 KB | 3 |
+| **TypeScript** | `▓▓▓▓▓▓▓░░░░░░░░░░░░░` 36.4% | 830.20 KB | 2 |
+| **CSS** | `▓▓▓▓▓░░░░░░░░░░░░░░░` 23.2% | 530.50 KB | 3 |
 | **JavaScript** | `▓▓▓░░░░░░░░░░░░░░░░░` 15.7% | 357.72 KB | 5 |
-| **Python** | `▓▓▓░░░░░░░░░░░░░░░░░` 14.3% | 325.05 KB | 4 |
-| **HTML** | `▓░░░░░░░░░░░░░░░░░░░` 5.3% | 120.05 KB | 3 |
+| **Python** | `▓▓▓░░░░░░░░░░░░░░░░░` 14.2% | 324.95 KB | 4 |
+| **HTML** | `▓░░░░░░░░░░░░░░░░░░░` 5.3% | 120.34 KB | 3 |
 | **Java** | `▓░░░░░░░░░░░░░░░░░░░` 5.3% | 120.03 KB | 1 |
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-36.3%25-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 36.3%" />
+  <img src="https://img.shields.io/badge/TypeScript-36.4%25-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 36.4%" />
   <img src="https://img.shields.io/badge/CSS-23.2%25-663399?style=flat-square&logo=css3&logoColor=white" alt="CSS 23.2%" />
   <img src="https://img.shields.io/badge/JavaScript-15.7%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript 15.7%" />
-  <img src="https://img.shields.io/badge/Python-14.3%25-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 14.3%" />
+  <img src="https://img.shields.io/badge/Python-14.2%25-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 14.2%" />
   <img src="https://img.shields.io/badge/HTML-5.3%25-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML 5.3%" />
   <img src="https://img.shields.io/badge/Java-5.3%25-B07219?style=flat-square&logo=openjdk&logoColor=white" alt="Java 5.3%" />
 </p>
 
-<sub>最后更新 / updated at 2026-11-09 19:26（UTC+8）</sub>
+<sub>最后更新 / updated at 2026-11-16 19:10（UTC+8）</sub>
 <!-- LANG_STATS:END -->
 
 </details>
