@@ -62,10 +62,10 @@
   <img src="https://img.shields.io/badge/Forks-26-6d6d66?style=flat-square" alt="Forks" />
   <img src="https://img.shields.io/badge/Stars-5-b8860b?style=flat-square" alt="Stars" />
   <img src="https://img.shields.io/badge/Commits-992-b45b63?style=flat-square" alt="Commits" />
-  <img src="https://img.shields.io/badge/Followers-1-b45b63?style=flat-square" alt="Followers" />
+  <img src="https://img.shields.io/badge/Followers-2-b45b63?style=flat-square" alt="Followers" />
 </p>
 
-<sub>**2023-11-14** 加入 · 关注者 **1** · 关注中 **8** · 同步于 2026-11-16 19:10（UTC+8）</sub>
+<sub>**2023-11-14** 加入 · 关注者 **2** · 关注中 **8** · 同步于 2026-11-23 20:28（UTC+8）</sub>
 <!-- STATS_SUMMARY:END -->
 
 <div align="center">
@@ -105,7 +105,7 @@
   <img src="https://img.shields.io/badge/Java-5.3%25-B07219?style=flat-square&logo=openjdk&logoColor=white" alt="Java 5.3%" />
 </p>
 
-<sub>最后更新 / updated at 2026-11-16 19:10（UTC+8）</sub>
+<sub>最后更新 / updated at 2026-11-23 20:28（UTC+8）</sub>
 <!-- LANG_STATS:END -->
 
 </details>
