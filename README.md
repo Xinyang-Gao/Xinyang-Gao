@@ -145,7 +145,7 @@
 
 <br>
 
-<!-- BLOG-POST-LIST:START -->- [四类细胞模型](https://xinyang-gao.github.io/works/四类细胞模型/) · <sub>2026年00月28日</sub>- [探囊取物](https://github.com/Xinyang-Gao/bundle-stash) · <sub>2026年00月30日</sub>- [SVG绘制动画](https://xinyang-gao.github.io/works/SVG绘制动画/) · <sub>2026年00月25日</sub>- [家乡的秋天](https://xinyang-gao.github.io/articles/家乡的秋天.html) · <sub>2026年00月18日</sub>- [我帮 Tooltip 治好了&quot;强迫换行症&quot;，过程比想象中曲折](https://xinyang-gao.github.io/articles/我帮Tooltip治好了强迫换行症过程比想象中曲折.html) · <sub>2026年00月27日</sub><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [开卷与经典：阅读的两翼](https://xinyang-gao.github.io/articles/开卷与经典-阅读的两翼.html) · <sub>2026年00月05日</sub>- [无泛读则窄，无精读则浅](https://xinyang-gao.github.io/articles/无泛读则窄-无精读则浅.html) · <sub>2026年00月05日</sub>- [四类细胞模型](https://xinyang-gao.github.io/works/四类细胞模型/) · <sub>2026年00月28日</sub>- [探囊取物](https://github.com/Xinyang-Gao/bundle-stash) · <sub>2026年00月30日</sub>- [SVG绘制动画](https://xinyang-gao.github.io/works/SVG绘制动画/) · <sub>2026年00月25日</sub><!-- BLOG-POST-LIST:END -->
 
 <sub>From [RSS](https://xinyang-gao.github.io/rss.xml)</sub>
 
