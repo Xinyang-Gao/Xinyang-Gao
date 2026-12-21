@@ -50,11 +50,11 @@
   <img src="https://img.shields.io/badge/Own%20Repos-8-b45b63?style=flat-square" alt="Own Repos" />
   <img src="https://img.shields.io/badge/Forks-26-6d6d66?style=flat-square" alt="Forks" />
   <img src="https://img.shields.io/badge/Stars-5-b8860b?style=flat-square" alt="Stars" />
-  <img src="https://img.shields.io/badge/Commits-1018-b45b63?style=flat-square" alt="Commits" />
+  <img src="https://img.shields.io/badge/Commits-1020-b45b63?style=flat-square" alt="Commits" />
   <img src="https://img.shields.io/badge/Followers-1-b45b63?style=flat-square" alt="Followers" />
 </p>
 
-<sub>**2023-11-14** 加入 · 关注者 **1** · 关注中 **8** · 同步于 2026-12-15 03:03（UTC+8）</sub>
+<sub>**2023-11-14** 加入 · 关注者 **1** · 关注中 **8** · 同步于 2026-12-21 18:28（UTC+8）</sub>
 <!-- STATS_SUMMARY:END -->
 
 <div align="center">
@@ -72,17 +72,17 @@
 <br>
 
 <!-- LANG_STATS:START -->
-**全部自有仓库代码总量 / Total own-repo code：`2.48 MB`**（2,602,091 字节 / bytes）
+**全部自有仓库代码总量 / Total own-repo code：`2.48 MB`**（2,602,066 字节 / bytes）
 
 覆盖 / covering **6** 种语言 / languages · 统计范围 / scope：**8** 个非 Fork 仓库 / non-fork repos
 
 | 语言 / Language | 占比 / Share | 代码量 / Size | 仓库数 / Repos |
 | :--- | :--- | ---: | ---: |
-| **TypeScript** | `▓▓▓▓▓▓▓░░░░░░░░░░░░░` 35.0% | 889.17 KB | 2 |
+| **TypeScript** | `▓▓▓▓▓▓▓░░░░░░░░░░░░░` 35.0% | 889.15 KB | 2 |
 | **CSS** | `▓▓▓▓░░░░░░░░░░░░░░░░` 21.8% | 553.41 KB | 3 |
 | **JavaScript** | `▓▓▓░░░░░░░░░░░░░░░░░` 15.2% | 387.42 KB | 5 |
 | **Python** | `▓▓▓░░░░░░░░░░░░░░░░░` 12.9% | 328.66 KB | 4 |
-| **HTML** | `▓▓░░░░░░░░░░░░░░░░░░` 9.8% | 249.06 KB | 3 |
+| **HTML** | `▓▓░░░░░░░░░░░░░░░░░░` 9.8% | 249.05 KB | 3 |
 | **Java** | `▓░░░░░░░░░░░░░░░░░░░` 5.2% | 133.39 KB | 1 |
 
 <p>
@@ -94,7 +94,7 @@
   <img src="https://img.shields.io/badge/Java-5.2%25-B07219?style=flat-square&logo=openjdk&logoColor=white" alt="Java 5.2%" />
 </p>
 
-<sub>最后更新 / updated at 2026-12-15 03:03（UTC+8）</sub>
+<sub>最后更新 / updated at 2026-12-21 18:28（UTC+8）</sub>
 <!-- LANG_STATS:END -->
 
 </details>
