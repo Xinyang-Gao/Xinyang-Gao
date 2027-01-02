@@ -1,8 +1,7 @@
-name: 同步最近文章 / Sync Recent Posts
+name: Sync Recent Posts
 
 on:
   schedule:
-    # 每天 08:23（北京时间）拉取一次博客 RSS
     # Fetch the blog RSS once a day at 08:23 (UTC+8)
     - cron: "23 0 * * *"
   workflow_dispatch:
@@ -14,17 +13,20 @@ jobs:
   update-blog-posts:
     runs-on: ubuntu-latest
     steps:
-      - name: 检出仓库 / Checkout repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: 拉取最新文章 / Fetch latest posts
+      - name: Fetch latest posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: "BLOG-POST-LIST"
           feed_list: "https://xinyang-gao.github.io/rss.xml"
           max_post_count: 5
           readme_path: "README.md"
+          # $newline becomes \n - without it all posts end up on a single line
           template: |
-            - [$title]($url) · <sub>$date</sub>
-          date_format: "yyyy年MM月dd日"
+            $newline- [$title]($url) · <sub>$date</sub>
+          # dateformat tokens: mmm = short month name, dd = day, yyyy = year
+          # Uppercase MM means minutes and would render as 00
+          date_format: "mmm dd, yyyy"
           gh_token: ${{ secrets.GITHUB_TOKEN }}

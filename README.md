@@ -1,120 +1,85 @@
-<div align="center">
-
-  <a href="https://xinyang-gao.github.io">
-    <img src="https://github.com/Xinyang-Gao.png?size=160" alt="高新炀 / GaoXinYang" width="96" />
-  </a>
-
-  <h3>GaoXinYang</h3>
-
-  <sub>INTP · 高一在读 · 2023 年加入 GitHub</sub>
-
-  Hi, my friend!
-  <sub>谢谢你在茫茫互联网中找到我</sub>
-
-  <br>
-
-  <a href="https://xinyang-gao.github.io"><kbd>Website</kbd></a>
-  <a href="mailto:gao_xinyang@foxmail.com"><kbd>Emali</kbd></a>
-
-</div>
+<div align="center">Hi, my friend!</div>
 
 ---
 
-## 现在 / Now
+I’m a sixteen-year-old high school freshman. I usually enjoy playing Minecraft, and I also like to draw in my free time. I also love tinkering with some weird little projects.
 
-- **在玩** · Minecraft
-- **在学** · Python
-- **在建** · [个人网站](https://github.com/Xinyang-Gao/xinyang-gao.github.io)
-
-## 项目 / Featured
+## Featured
 
 <!-- PINNED_REPOS:START -->
-**[bundle-stash](https://github.com/Xinyang-Gao/bundle-stash)** <sub>`Java` · ★ 1</sub>
-<sub>Shows the contents of all your bundles in a sidebar on container screens, with categories, search, and one-click deposit/withdraw.</sub>
-
-**[SVG2Desmos](https://github.com/Xinyang-Gao/SVG2Desmos)** <sub>`Python` · ★ 2</sub>
-<sub>Turn SVG graphics into math formulas you can directly paste into Desmos.</sub>
-
-**[xinyang-gao.github.io](https://github.com/Xinyang-Gao/xinyang-gao.github.io)** <sub>`TypeScript` · ★ 2</sub>
-<sub>我的个人网站 / My personal website</sub>
-
-**[cursor-fx-userscript](https://github.com/Xinyang-Gao/cursor-fx-userscript)** <sub>`JavaScript`</sub>
-<sub>A Tampermonkey userscript that replaces the system cursor with a smooth dot and ring cursor, featuring hover fitting, text caret mode, click spring scale, and scroll trail.</sub>
+| Repo | Language | ★ | Description |
+| :--- | :--- | ---: | :--- |
+| **[bundle-stash](https://github.com/Xinyang-Gao/bundle-stash)** | `Java` | 1 | Shows the contents of all your bundles in a sidebar on container screens, with categories, search, and one-click deposit/withdraw. |
+| **[SVG2Desmos](https://github.com/Xinyang-Gao/SVG2Desmos)** | `Python` | 2 | Turn SVG graphics into math formulas you can directly paste into Desmos. |
+| **[xinyang-gao.github.io](https://github.com/Xinyang-Gao/xinyang-gao.github.io)** | `TypeScript` | 2 | My personal website |
+| **[cursor-fx-userscript](https://github.com/Xinyang-Gao/cursor-fx-userscript)** | `JavaScript` | — | A Tampermonkey userscript that replaces the system cursor with a smooth dot and ring cursor, featuring hover fitting, text caret mode, click spring scale, and scroll trail. |
 <!-- PINNED_REPOS:END -->
 
-## 数据 / Stats
+## Stats
 
 <!-- STATS_SUMMARY:START -->
-<p>
-  <img src="https://img.shields.io/badge/Public%20Repos-34-b45b63?style=flat-square&logo=github" alt="Public Repos" />
-  <img src="https://img.shields.io/badge/Own%20Repos-8-b45b63?style=flat-square" alt="Own Repos" />
-  <img src="https://img.shields.io/badge/Forks-26-6d6d66?style=flat-square" alt="Forks" />
-  <img src="https://img.shields.io/badge/Stars-5-b8860b?style=flat-square" alt="Stars" />
-  <img src="https://img.shields.io/badge/Commits-1024-b45b63?style=flat-square" alt="Commits" />
-  <img src="https://img.shields.io/badge/Followers-1-b45b63?style=flat-square" alt="Followers" />
-</p>
+| Metric | Value |
+| :--- | ---: |
+| Public Repos | 34 |
+| Own Repos | 8 |
+| Forks | 26 |
+| Stars | 5 |
+| Commits | 1024 |
+| Followers | 1 |
 
-<sub>**2023-11-14** 加入 · 关注者 **1** · 关注中 **8** · 同步于 2026-12-28 19:20（UTC+8）</sub>
+<sub>Joined **2023-11-14** · Followers **1** · Following **8** · Synced at 2026-12-28 19:20 (UTC+8)</sub>
 <!-- STATS_SUMMARY:END -->
 
-<div align="center">
-  <a href="https://github.com/Xinyang-Gao">
-    <img height="160" src="https://github-readme-stats.vercel.app/api?username=Xinyang-Gao&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=12&bg_color=f4f3f0&title_color=23231f&text_color=6d6d66&icon_color=b45b63" alt="GitHub 总览 / GitHub overview" />
-  </a>
-  <a href="https://github.com/Xinyang-Gao">
-    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xinyang-Gao&layout=compact&langs_count=8&hide_border=true&border_radius=12&card_width=300&bg_color=f4f3f0&title_color=23231f&text_color=6d6d66" alt="最常使用语言 / Most used languages" />
-  </a>
-</div>
-
-<details>
-<summary>语言统计 / Language stats </summary>
-
-<br>
+### Language share
 
 <!-- LANG_STATS:START -->
-**全部自有仓库代码总量 / Total own-repo code：`2.51 MB`**（2,629,142 字节 / bytes）
+**Total own-repo code: `2.51 MB`** (2,629,142 bytes)
 
-覆盖 / covering **6** 种语言 / languages · 统计范围 / scope：**8** 个非 Fork 仓库 / non-fork repos
+Covering **6** languages · Scope: **8** non-fork repos
 
-| 语言 / Language | 占比 / Share | 代码量 / Size | 仓库数 / Repos |
-| :--- | :--- | ---: | ---: |
-| **TypeScript** | `▓▓▓▓▓▓▓░░░░░░░░░░░░░` 34.7% | 891.29 KB | 2 |
-| **CSS** | `▓▓▓▓░░░░░░░░░░░░░░░░` 21.6% | 553.41 KB | 3 |
-| **JavaScript** | `▓▓▓░░░░░░░░░░░░░░░░░` 15.5% | 397.90 KB | 5 |
-| **Python** | `▓▓▓░░░░░░░░░░░░░░░░░` 13.2% | 337.81 KB | 4 |
-| **HTML** | `▓▓░░░░░░░░░░░░░░░░░░` 9.7% | 249.06 KB | 3 |
-| **Java** | `▓░░░░░░░░░░░░░░░░░░░` 5.4% | 138.06 KB | 1 |
+```mermaid
+pie showData
+    title Language share (KB)
+    "TypeScript" : 891.29
+    "CSS" : 553.41
+    "JavaScript" : 397.90
+    "Python" : 337.81
+    "HTML" : 249.06
+    "Java" : 138.06
+```
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-34.7%25-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 34.7%" />
-  <img src="https://img.shields.io/badge/CSS-21.6%25-663399?style=flat-square&logo=css3&logoColor=white" alt="CSS 21.6%" />
-  <img src="https://img.shields.io/badge/JavaScript-15.5%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript 15.5%" />
-  <img src="https://img.shields.io/badge/Python-13.2%25-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 13.2%" />
-  <img src="https://img.shields.io/badge/HTML-9.7%25-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML 9.7%" />
-  <img src="https://img.shields.io/badge/Java-5.4%25-B07219?style=flat-square&logo=openjdk&logoColor=white" alt="Java 5.4%" />
-</p>
+| Language | Share | Size | Repos |
+| :--- | ---: | ---: | ---: |
+| **TypeScript** | 34.7% | 891.29 KB | 2 |
+| **CSS** | 21.6% | 553.41 KB | 3 |
+| **JavaScript** | 15.5% | 397.90 KB | 5 |
+| **Python** | 13.2% | 337.81 KB | 4 |
+| **HTML** | 9.7% | 249.06 KB | 3 |
+| **Java** | 5.4% | 138.06 KB | 1 |
 
-<sub>最后更新 / updated at 2026-12-28 19:20（UTC+8）</sub>
+<sub>Last updated 2026-12-28 19:20 (UTC+8)</sub>
 <!-- LANG_STATS:END -->
 
-</details>
-
 <details>
-<summary>贡献与奖杯 / Contributions &amp; trophies</summary>
+<summary>More charts</summary>
 
 <br>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Xinyang-Gao&hide_border=true&border_radius=12&background=f4f3f0&border=e4e1da&ring=b45b63&fire=b45b63&currStreakNum=23231f&sideNums=6d6d66&currStreakLabel=b45b63&sideLabels=23231f&dates=6d6d66" alt="GitHub 连续贡献 / Contribution streak" />
+  <a href="https://github.com/Xinyang-Gao">
+    <img height="160" src="https://github-readme-stats.vercel.app/api?username=Xinyang-Gao&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=12&bg_color=f4f3f0&title_color=23231f&text_color=6d6d66&icon_color=b45b63" alt="GitHub overview" />
+  </a>
   <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Xinyang-Gao&hide_border=true&area=true&bg_color=f4f3f0&color=23231f&line=b45b63&point=984a52&area_color=eee0e1" alt="全年贡献折线图 / Yearly contribution graph" />
+  <img src="https://streak-stats.demolab.com?user=Xinyang-Gao&hide_border=true&border_radius=12&background=f4f3f0&border=e4e1da&ring=b45b63&fire=b45b63&currStreakNum=23231f&sideNums=6d6d66&currStreakLabel=b45b63&sideLabels=23231f&dates=6d6d66" alt="Contribution streak" />
   <br><br>
-  <img src="https://github-profile-trophy.vercel.app/?username=Xinyang-Gao&theme=flat&row=1&column=8&no-frame=true&no-bg=true&margin-w=8" alt="GitHub 奖杯 / Profile trophies" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Xinyang-Gao&hide_border=true&area=true&bg_color=f4f3f0&color=23231f&line=b45b63&point=984a52&area_color=eee0e1" alt="Yearly contribution graph" />
+  <br><br>
+  <img src="https://github-profile-trophy.vercel.app/?username=Xinyang-Gao&theme=flat&row=1&column=8&no-frame=true&no-bg=true&margin-w=8" alt="Profile trophies" />
 </div>
 
 </details>
 
-## 技术栈 / Stack
+## Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -131,34 +96,26 @@
 
 ---
 
-## 找到我 / Find me
+## Recent posts
 
-| 渠道 / Channel | 地址 / Where |
+<!-- BLOG-POST-LIST:START -->
+- [开卷与经典：阅读的两翼](https://xinyang-gao.github.io/articles/开卷与经典-阅读的两翼.html) · <sub>Dec 05, 2026</sub>
+- [无泛读则窄，无精读则浅](https://xinyang-gao.github.io/articles/无泛读则窄-无精读则浅.html) · <sub>Dec 05, 2026</sub>
+- [四类细胞模型](https://xinyang-gao.github.io/works/四类细胞模型/) · <sub>Nov 28, 2026</sub>
+- [探囊取物](https://github.com/Xinyang-Gao/bundle-stash) · <sub>Sep 30, 2026</sub>
+- [SVG绘制动画](https://xinyang-gao.github.io/works/SVG绘制动画/) · <sub>Sep 25, 2026</sub>
+<!-- BLOG-POST-LIST:END -->
+
+## Find me
+
+| Channel | Where |
 | :--- | :--- |
-| 网站 / Website | [xinyang-gao.github.io](https://xinyang-gao.github.io) |
+| Website | [xinyang-gao.github.io](https://xinyang-gao.github.io) |
 | GitHub | [@Xinyang-Gao](https://github.com/Xinyang-Gao) |
 | Email | [gao_xinyang@foxmail.com](mailto:gao_xinyang@foxmail.com) |
----
-
-<details>
-<summary>最近写的文章 / Recent posts</summary>
-
-<br>
-
-<!-- BLOG-POST-LIST:START -->- [开卷与经典：阅读的两翼](https://xinyang-gao.github.io/articles/开卷与经典-阅读的两翼.html) · <sub>2026年00月05日</sub>- [无泛读则窄，无精读则浅](https://xinyang-gao.github.io/articles/无泛读则窄-无精读则浅.html) · <sub>2026年00月05日</sub>- [四类细胞模型](https://xinyang-gao.github.io/works/四类细胞模型/) · <sub>2026年00月28日</sub>- [探囊取物](https://github.com/Xinyang-Gao/bundle-stash) · <sub>2026年00月30日</sub>- [SVG绘制动画](https://xinyang-gao.github.io/works/SVG绘制动画/) · <sub>2026年00月25日</sub><!-- BLOG-POST-LIST:END -->
-
-<sub>From [RSS](https://xinyang-gao.github.io/rss.xml)</sub>
-
-</details>
 
 ---
 
 <div align="center">
-
 <img src="https://komarev.com/ghpvc/?username=Xinyang-Gao&label=views&color=b45b63&style=flat-square" alt="Profile views" />
-
-<br>
-
-<sub><a href="https://github.com/Xinyang-Gao/Xinyang-Gao/actions">GitHub Actions</a> 维护更新</sub>
-
 </div>
