@@ -11,8 +11,7 @@ I’m a sixteen-year-old high school freshman. I usually enjoy playing Minecraft
 | :--- | :--- | ---: | :--- |
 | **[bundle-stash](https://github.com/Xinyang-Gao/bundle-stash)** | `Java` | 1 | Shows the contents of all your bundles in a sidebar on container screens, with categories, search, and one-click deposit/withdraw. |
 | **[SVG2Desmos](https://github.com/Xinyang-Gao/SVG2Desmos)** | `Python` | 2 | Turn SVG graphics into math formulas you can directly paste into Desmos. |
-| **[xinyang-gao.github.io](https://github.com/Xinyang-Gao/xinyang-gao.github.io)** | `TypeScript` | 2 | My personal website |
-| **[cursor-fx-userscript](https://github.com/Xinyang-Gao/cursor-fx-userscript)** | `JavaScript` | — | A Tampermonkey userscript that replaces the system cursor with a smooth dot and ring cursor, featuring hover fitting, text caret mode, click spring scale, and scroll trail. |
+| **[xinyang-gao.github.io](https://github.com/Xinyang-Gao/xinyang-gao.github.io)** | `TypeScript` | 2 | 我的个人网站 / My personal website |
 <!-- PINNED_REPOS:END -->
 
 ## Stats
@@ -24,40 +23,40 @@ I’m a sixteen-year-old high school freshman. I usually enjoy playing Minecraft
 | Own Repos | 8 |
 | Forks | 26 |
 | Stars | 5 |
-| Commits | 1024 |
+| Commits | 1032 |
 | Followers | 1 |
 
-<sub>Joined **2023-11-14** · Followers **1** · Following **8** · Synced at 2026-12-28 19:20 (UTC+8)</sub>
+<sub>Joined **2023-11-14** · Followers **1** · Following **8** · Synced at 2027-01-02 17:08 (UTC+8)</sub>
 <!-- STATS_SUMMARY:END -->
 
 ### Language share
 
 <!-- LANG_STATS:START -->
-**Total own-repo code: `2.51 MB`** (2,629,142 bytes)
+**Total own-repo code: `2.54 MB`** (2,664,870 bytes)
 
 Covering **6** languages · Scope: **8** non-fork repos
 
 ```mermaid
 pie showData
     title Language share (KB)
-    "TypeScript" : 891.29
-    "CSS" : 553.41
+    "TypeScript" : 915.28
+    "CSS" : 561.87
     "JavaScript" : 397.90
-    "Python" : 337.81
-    "HTML" : 249.06
-    "Java" : 138.06
+    "Python" : 337.88
+    "HTML" : 249.74
+    "Java" : 139.75
 ```
 
 | Language | Share | Size | Repos |
 | :--- | ---: | ---: | ---: |
-| **TypeScript** | 34.7% | 891.29 KB | 2 |
-| **CSS** | 21.6% | 553.41 KB | 3 |
-| **JavaScript** | 15.5% | 397.90 KB | 5 |
-| **Python** | 13.2% | 337.81 KB | 4 |
-| **HTML** | 9.7% | 249.06 KB | 3 |
-| **Java** | 5.4% | 138.06 KB | 1 |
+| **TypeScript** | 35.2% | 915.28 KB | 2 |
+| **CSS** | 21.6% | 561.87 KB | 3 |
+| **JavaScript** | 15.3% | 397.90 KB | 5 |
+| **Python** | 13.0% | 337.88 KB | 4 |
+| **HTML** | 9.6% | 249.74 KB | 3 |
+| **Java** | 5.4% | 139.75 KB | 1 |
 
-<sub>Last updated 2026-12-28 19:20 (UTC+8)</sub>
+<sub>Last updated 2027-01-02 17:08 (UTC+8)</sub>
 <!-- LANG_STATS:END -->
 
 <details>
